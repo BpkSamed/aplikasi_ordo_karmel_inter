@@ -17,8 +17,7 @@ if (keystorePropertiesFile.exists()) {
 android {
     namespace = "com.example.aplikasi_ordo_karmel_inter"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = "28.2.13676358"
-
+    ndkVersion = "27.0.12077973"
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -30,7 +29,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.aplikasi_ordo_karmel_inter"
+        applicationId = "com.aplikasi_ordo_karmel_inter"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -40,21 +39,10 @@ android {
     }
 
     // --- BLOK ANTI-ERROR STRIPPING (DO NOT STRIP) ---
-    packaging {
-        jniLibs {
-            keepDebugSymbols.add("**/*.so")
-            useLegacyPackaging = true
-        }
-        resources {
-            excludes.add("/META-INF/{AL2.0,LGPL2.1}")
-        }
-    }
+    
     
     // Memaksa seluruh modul native untuk tidak di-strip oleh Gradle toolchain
-    androidResources {
-        @Suppress("UnstableApiUsage")
-        ignoreAssetsPattern = ""
-    }
+    
     // ------------------------------------------------
 
     signingConfigs {
@@ -70,11 +58,6 @@ android {
         release {
             signingConfig = signingConfigs.getByName("release")
             // Menambahkan instruksi doNotStrip secara eksplisit pada kompilasi native
-            packaging {
-                jniLibs {
-                    keepDebugSymbols.add("**/*.so")
-                }
-            }
         }
     }
 }

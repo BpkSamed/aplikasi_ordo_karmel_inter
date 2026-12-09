@@ -161,12 +161,33 @@ class _HalamanDaftarDataNonAnggotaState extends State<HalamanDaftarDataNonAnggot
           itemCount: snapshot.data!.length,
           itemBuilder: (context, index) {
             final addr = snapshot.data![index];
-            final title = addr['city'] != null ? "${addr['city']}, ${addr['country']}" : (t.noCity ?? "Tanpa Kota");
+            
+            // TITLE: Nama Gedung (Tulisan Paling Besar)
+            // Jika house_name kosong, tampilkan fallback "Tanpa Nama"
+            final houseName = (addr['house_name'] != null && addr['house_name'].toString().trim().isNotEmpty)
+                ? addr['house_name']
+                : (t.noName ?? "Tanpa Nama");
+
+            // SUBTITLE: Standar Internasional (Jalan, Kota, Negara)
+            final List<String> addressParts = [];
+            if (addr['street'] != null && addr['street'].toString().trim().isNotEmpty) {
+              addressParts.add(addr['street']);
+            }
+            if (addr['city'] != null && addr['city'].toString().trim().isNotEmpty) {
+              addressParts.add(addr['city']);
+            }
+            if (addr['country'] != null && addr['country'].toString().trim().isNotEmpty) {
+              addressParts.add(addr['country']);
+            }
+            
+            // Gabungkan dengan koma, atau beri '-' jika semuanya kosong
+            final subtitle = addressParts.isNotEmpty ? addressParts.join(', ') : '-';
+
             return _buildListItem(
-              title: title,
-              subtitle: "${addr['street'] ?? '-'} • ${addr['house_name'] ?? ''}",
+              title: houseName,
+              subtitle: subtitle,
               onEdit: () => _navigateToEdit(addr, 0), // TabIndex 0 untuk Alamat
-              onDelete: () => _deleteData('addresses', addr['id'], title, t),
+              onDelete: () => _deleteData('addresses', addr['id'], houseName, t),
               baseWidth: baseWidth,
               t: t,
             );

@@ -709,5 +709,35 @@
   "logoutConfirmTitle": "Confirmatio Exitus",
   "logoutConfirmMessage": "Visne rationem tuam exire?",
   "btnNo": "Non",
-  "btnYes": "Ita"
+  "btnYes": "Ita",
+
+  "validationEmptyName": "Nomen vacuum esse non potest",
+  "validationEmptyDiocese": "Dioecesis vacua esse non potest",
+  "exCarmeliteEntityLabel": "Provincia Originis (Ex Carmelita Entity)",
+  "statusLabel": "Titulus / Status",
+  "selectAddressHint": "Elige Domicilium",
+  "selectOrdinationDateHint": "Elige Diem Ordinationis",
+  "selectTransferDateHint": "Elige Diem Translationis",
+  "transferDateLabel": "Dies Translationis",
+  "saveSuccessMsg": "Data Episcopi feliciter servata sunt.",
+  "errorMsg": "Error accidit",
+
+  "editMasterData": "Recensere Datorum",
+  "manageMasterData": "Curo Datorum",
+  "houseFunctions": "Functio Domus / Abbreviationes",
+  "abbreviation": "Abbreviatio (ex. Pa)",
+  "fullName": "Nomen Plenum (ex. Paroecia)",
+  "saveSelection": "Servare Optionem",
+  "manageCategories": "Curo Categoriae Entitatis",
+  "addCategory": "Nova Categoria",
+  "categoryEntityNameRequired": "Categoria et Nomen Entitatis requiruntur!",
+  "parentEntityConventusNameRequired": "Entitas Parens et Nomen Monasterii requiruntur!",
+
+  "selectHouses": "Elige Domus (Conventus)",
+  "houses": "Domus (Conventus)",
+  "housesSelected": "Domus electae",
+  "searchHint": "Quaerere...",
+  "searchHouseHint": "Quaerere nomen domus...",
+  "shortAbbreviation": "Brevis (ex. Pa)",
+  "longDescription": "Longa (ex. Paroecia)"
 }

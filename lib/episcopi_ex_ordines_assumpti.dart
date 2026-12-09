@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:intl/intl.dart'; // Tambahkan untuk memformat tanggal
 import 'l10n/app_localizations.dart'; // IMPORT LOKALISASI
 
 /// =================================================================
@@ -15,13 +16,14 @@ class HalamanEpiscopi extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(t.episcopiTitle), // Translate title
+        title: Text(t.episcopiTitle ?? "Episcopi Ex Ordine Assumpti"), // Translate title
       ),
       body: LayoutBuilder(
         builder: (context, constraints) {
           final double baseWidth = constraints.maxWidth;
 
-          return FutureBuilder<List<Map<String, dynamic>>>(
+          // MENGGUNAKAN List<dynamic> UNTUK MENGHINDARI ERROR PARSER '>>>'
+          return FutureBuilder<List<dynamic>>(
             future: supabase.from('episcopi').select('*, addresses(*)'), 
             builder: (context, snapshot) {
               if (snapshot.connectionState == ConnectionState.waiting) {
@@ -38,12 +40,14 @@ class HalamanEpiscopi extends StatelessWidget {
               }
 
               // 1. SIAPKAN DATA CADANGAN (FALLBACK) SAAT DATABASE KOSONG
-              final List<Map<String, dynamic>> dataKosong = [
+              final List<dynamic> dataKosong = [
                 {
-                  "name": t.noBishopData, // Translate data kosong
+                  "name": t.noBishopData ?? "Tidak ada data Uskup", 
                   "diocese": "-",
                   "ex_carmelite_entity": "-",
                   "status": "-",
+                  "ordination_date": null,
+                  "transfer_date": null,
                   "photo_url": null,
                   "addresses": {
                     "house_name": "-",
@@ -68,7 +72,7 @@ class HalamanEpiscopi extends StatelessWidget {
                 padding: EdgeInsets.all(baseWidth * 0.03),
                 itemCount: daftarUskup.length,
                 itemBuilder: (context, index) {
-                  final uskup = daftarUskup[index];
+                  final uskup = daftarUskup[index] as Map<String, dynamic>;
                   final String? photoUrl = uskup["photo_url"];
 
                   return Card(
@@ -100,7 +104,7 @@ class HalamanEpiscopi extends StatelessWidget {
                       ),
                       trailing: Icon(Icons.arrow_forward_ios, size: baseWidth * 0.04, color: Colors.brown),
                       onTap: () {
-                        if (uskup["name"] == t.noBishopData) {
+                        if (uskup["name"] == (t.noBishopData ?? "Tidak ada data Uskup")) {
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(
                               content: Text(
@@ -139,11 +143,25 @@ class HalamanDetailEpiscopi extends StatelessWidget {
 
   const HalamanDetailEpiscopi({super.key, required this.dataUskup});
 
+  // Fungsi bantuan untuk format tanggal
+  String _formatTanggal(String? tanggalString) {
+    if (tanggalString == null || tanggalString.trim().isEmpty) return '-';
+    try {
+      final date = DateTime.parse(tanggalString);
+      return DateFormat('dd MMM yyyy').format(date); // Contoh: 15 Oct 2026
+    } catch (e) {
+      return tanggalString; 
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = AppLocalizations.of(context)!; // Inisialisasi lokalisasi
     final Map<String, dynamic> address = dataUskup["addresses"] ?? {};
     final String? photoUrl = dataUskup["photo_url"];
+
+    final String tglTahbisan = _formatTanggal(dataUskup["ordination_date"]);
+    final String tglPindah = _formatTanggal(dataUskup["transfer_date"]);
 
     return Scaffold(
       appBar: AppBar(
@@ -201,7 +219,12 @@ class HalamanDetailEpiscopi extends StatelessWidget {
                 ),
                 SizedBox(height: baseWidth * 0.025),
                 _buildInfoRow(Icons.account_balance, t.exCarmeliteEntity ?? "Ex Carmelite Entity", dataUskup["ex_carmelite_entity"] ?? '-', baseWidth),
-                _buildInfoRow(Icons.info, t.status ?? "Status", dataUskup["status"] ?? '-', baseWidth),
+                _buildInfoRow(Icons.info, t.statusLabel ?? t.status ?? "Status", dataUskup["status"] ?? '-', baseWidth),
+                
+                // DATA TANGGAL
+                _buildInfoRow(Icons.calendar_month, t.ordinationDateLabel ?? "Tanggal Tahbisan", tglTahbisan, baseWidth),
+                _buildInfoRow(Icons.event, t.transferDateLabel ?? "Tanggal Pindah", tglPindah, baseWidth),
+                
                 SizedBox(height: baseWidth * 0.06),
 
                 // Data Alamat

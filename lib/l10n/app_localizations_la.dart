@@ -77,7 +77,7 @@ class AppLocalizationsLa extends AppLocalizations {
   String get directoryManagementMenu => 'Menu Administrationis Directorii';
 
   @override
-  String get manageMasterData => 'Administrare Data Principalia';
+  String get manageMasterData => 'Curo Datorum';
 
   @override
   String get masterDataSubtitle => 'Inscriptiones, Entitates et Monasteria';
@@ -923,7 +923,7 @@ class AppLocalizationsLa extends AppLocalizations {
 
   @override
   String get parentEntityConventusNameRequired =>
-      'Elige Entitatem Matrem et exple Nomen Monasterii!';
+      'Entitas Parens et Nomen Monasterii requiruntur!';
 
   @override
   String get conventusUpdateSuccess =>
@@ -933,7 +933,7 @@ class AppLocalizationsLa extends AppLocalizations {
   String get conventusSaveSuccess => 'Data Monasterii feliciter servata sunt!';
 
   @override
-  String get editMasterData => 'Recensere Data Principalia';
+  String get editMasterData => 'Recensere Datorum';
 
   @override
   String get editAddressTitle => 'Recensere Domicilium';
@@ -1565,4 +1565,74 @@ class AppLocalizationsLa extends AppLocalizations {
 
   @override
   String get logoutConfirmMessage => 'Visne rationem tuam exire?';
+
+  @override
+  String get validationEmptyName => 'Nomen vacuum esse non potest';
+
+  @override
+  String get validationEmptyDiocese => 'Dioecesis vacua esse non potest';
+
+  @override
+  String get exCarmeliteEntityLabel =>
+      'Provincia Originis (Ex Carmelita Entity)';
+
+  @override
+  String get statusLabel => 'Titulus / Status';
+
+  @override
+  String get selectAddressHint => 'Elige Domicilium';
+
+  @override
+  String get selectOrdinationDateHint => 'Elige Diem Ordinationis';
+
+  @override
+  String get selectTransferDateHint => 'Elige Diem Translationis';
+
+  @override
+  String get transferDateLabel => 'Dies Translationis';
+
+  @override
+  String get saveSuccessMsg => 'Data Episcopi feliciter servata sunt.';
+
+  @override
+  String get errorMsg => 'Error accidit';
+
+  @override
+  String get houseFunctions => 'Functio Domus / Abbreviationes';
+
+  @override
+  String get abbreviation => 'Abbreviatio (ex. Pa)';
+
+  @override
+  String get fullName => 'Nomen Plenum (ex. Paroecia)';
+
+  @override
+  String get saveSelection => 'Servare Optionem';
+
+  @override
+  String get manageCategories => 'Curo Categoriae Entitatis';
+
+  @override
+  String get addCategory => 'Nova Categoria';
+
+  @override
+  String get selectHouses => 'Elige Domus (Conventus)';
+
+  @override
+  String get houses => 'Domus (Conventus)';
+
+  @override
+  String get housesSelected => 'Domus electae';
+
+  @override
+  String get searchHint => 'Quaerere...';
+
+  @override
+  String get searchHouseHint => 'Quaerere nomen domus...';
+
+  @override
+  String get shortAbbreviation => 'Brevis (ex. Pa)';
+
+  @override
+  String get longDescription => 'Longa (ex. Paroecia)';
 }

@@ -915,7 +915,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get parentEntityConventusNameRequired =>
-      'Select Parent Entity and fill Monastery Name!';
+      'Parent Entity and Monastery Name are required!';
 
   @override
   String get conventusUpdateSuccess => 'Monastery data successfully updated!';
@@ -1553,4 +1553,74 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get logoutConfirmMessage => 'Are you sure you want to log out?';
+
+  @override
+  String get validationEmptyName => 'Name cannot be empty';
+
+  @override
+  String get validationEmptyDiocese => 'Diocese cannot be empty';
+
+  @override
+  String get exCarmeliteEntityLabel =>
+      'Province of Origin (Ex Carmelite Entity)';
+
+  @override
+  String get statusLabel => 'Title / Status';
+
+  @override
+  String get selectAddressHint => 'Select Address';
+
+  @override
+  String get selectOrdinationDateHint => 'Select Ordination Date';
+
+  @override
+  String get selectTransferDateHint => 'Select Transfer Date';
+
+  @override
+  String get transferDateLabel => 'Transfer Date';
+
+  @override
+  String get saveSuccessMsg => 'Bishop data successfully saved.';
+
+  @override
+  String get errorMsg => 'An error occurred';
+
+  @override
+  String get houseFunctions => 'House Functions / Abbreviations';
+
+  @override
+  String get abbreviation => 'Abbreviation (e.g., Pa)';
+
+  @override
+  String get fullName => 'Full Name (e.g., Paroecia)';
+
+  @override
+  String get saveSelection => 'Save Selection';
+
+  @override
+  String get manageCategories => 'Manage Entity Categories';
+
+  @override
+  String get addCategory => 'New Category';
+
+  @override
+  String get selectHouses => 'Select Houses (Conventus)';
+
+  @override
+  String get houses => 'Houses (Conventus)';
+
+  @override
+  String get housesSelected => 'Houses selected';
+
+  @override
+  String get searchHint => 'Search...';
+
+  @override
+  String get searchHouseHint => 'Search house name...';
+
+  @override
+  String get shortAbbreviation => 'Short (e.g., Pa)';
+
+  @override
+  String get longDescription => 'Long (e.g., Paroecia)';
 }

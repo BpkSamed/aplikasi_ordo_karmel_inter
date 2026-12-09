@@ -682,5 +682,35 @@
   "logoutConfirmTitle": "Confirmación de Cierre",
   "logoutConfirmMessage": "¿Estás seguro de que deseas cerrar sesión?",
   "btnNo": "No",
-  "btnYes": "Sí"
+  "btnYes": "Sí",
+
+  "validationEmptyName": "El nombre no puede estar vacío",
+  "validationEmptyDiocese": "La diócesis no puede estar vacía",
+  "exCarmeliteEntityLabel": "Provincia de Origen (Ex Entidad Carmelita)",
+  "statusLabel": "Título / Estado",
+  "selectAddressHint": "Seleccionar Dirección",
+  "selectOrdinationDateHint": "Seleccionar Fecha de Ordenación",
+  "selectTransferDateHint": "Seleccionar Fecha de Transferencia",
+  "transferDateLabel": "Fecha de Transferencia",
+  "saveSuccessMsg": "Datos del obispo guardados con éxito.",
+  "errorMsg": "Ocurrió un error",
+
+  "editMasterData": "Editar Datos Principales",
+  "manageMasterData": "Gestionar Datos Principales",
+  "houseFunctions": "Funciones de la Casa / Abreviaturas",
+  "abbreviation": "Abreviatura (ej. Pa)",
+  "fullName": "Nombre Completo (ej. Paroecia)",
+  "saveSelection": "Guardar Selección",
+  "manageCategories": "Gestionar Categorías de Entidades",
+  "addCategory": "Nueva Categoría",
+  "categoryEntityNameRequired": "¡La Categoría y el Nombre de la Entidad son obligatorios!",
+  "parentEntityConventusNameRequired": "¡La Entidad Matriz y el Nombre del Monasterio son obligatorios!",
+
+  "selectHouses": "Seleccionar Casas (Conventus)",
+  "houses": "Casas (Conventus)",
+  "housesSelected": "Casas seleccionadas",
+  "searchHint": "Buscar...",
+  "searchHouseHint": "Buscar nombre de casa...",
+  "shortAbbreviation": "Corto (ej. Pa)",
+  "longDescription": "Largo (ej. Paroecia)"
 }

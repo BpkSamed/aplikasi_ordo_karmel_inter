@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'l10n/app_localizations.dart';
-
+import 'package:bcrypt/bcrypt.dart';
 import 'curia_generalis.dart';
 import 'episcopi_ex_ordines_assumpti.dart';
 import 'heremitae.dart';

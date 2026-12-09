@@ -231,7 +231,7 @@ abstract class AppLocalizations {
   /// No description provided for @manageMasterData.
   ///
   /// In la, this message translates to:
-  /// **'Administrare Data Principalia'**
+  /// **'Curo Datorum'**
   String get manageMasterData;
 
   /// No description provided for @masterDataSubtitle.
@@ -1809,7 +1809,7 @@ abstract class AppLocalizations {
   /// No description provided for @parentEntityConventusNameRequired.
   ///
   /// In la, this message translates to:
-  /// **'Elige Entitatem Matrem et exple Nomen Monasterii!'**
+  /// **'Entitas Parens et Nomen Monasterii requiruntur!'**
   String get parentEntityConventusNameRequired;
 
   /// No description provided for @conventusUpdateSuccess.
@@ -1827,7 +1827,7 @@ abstract class AppLocalizations {
   /// No description provided for @editMasterData.
   ///
   /// In la, this message translates to:
-  /// **'Recensere Data Principalia'**
+  /// **'Recensere Datorum'**
   String get editMasterData;
 
   /// No description provided for @editAddressTitle.
@@ -2981,6 +2981,144 @@ abstract class AppLocalizations {
   /// In la, this message translates to:
   /// **'Visne rationem tuam exire?'**
   String get logoutConfirmMessage;
+
+  /// No description provided for @validationEmptyName.
+  ///
+  /// In la, this message translates to:
+  /// **'Nomen vacuum esse non potest'**
+  String get validationEmptyName;
+
+  /// No description provided for @validationEmptyDiocese.
+  ///
+  /// In la, this message translates to:
+  /// **'Dioecesis vacua esse non potest'**
+  String get validationEmptyDiocese;
+
+  /// No description provided for @exCarmeliteEntityLabel.
+  ///
+  /// In la, this message translates to:
+  /// **'Provincia Originis (Ex Carmelita Entity)'**
+  String get exCarmeliteEntityLabel;
+
+  /// No description provided for @statusLabel.
+  ///
+  /// In la, this message translates to:
+  /// **'Titulus / Status'**
+  String get statusLabel;
+
+  /// No description provided for @selectAddressHint.
+  ///
+  /// In la, this message translates to:
+  /// **'Elige Domicilium'**
+  String get selectAddressHint;
+
+  /// No description provided for @selectOrdinationDateHint.
+  ///
+  /// In la, this message translates to:
+  /// **'Elige Diem Ordinationis'**
+  String get selectOrdinationDateHint;
+
+  /// No description provided for @selectTransferDateHint.
+  ///
+  /// In la, this message translates to:
+  /// **'Elige Diem Translationis'**
+  String get selectTransferDateHint;
+
+  /// No description provided for @transferDateLabel.
+  ///
+  /// In la, this message translates to:
+  /// **'Dies Translationis'**
+  String get transferDateLabel;
+
+  /// No description provided for @saveSuccessMsg.
+  ///
+  /// In la, this message translates to:
+  /// **'Data Episcopi feliciter servata sunt.'**
+  String get saveSuccessMsg;
+
+  /// No description provided for @errorMsg.
+  ///
+  /// In la, this message translates to:
+  /// **'Error accidit'**
+  String get errorMsg;
+
+  /// No description provided for @houseFunctions.
+  ///
+  /// In la, this message translates to:
+  /// **'Functio Domus / Abbreviationes'**
+  String get houseFunctions;
+
+  /// No description provided for @abbreviation.
+  ///
+  /// In la, this message translates to:
+  /// **'Abbreviatio (ex. Pa)'**
+  String get abbreviation;
+
+  /// No description provided for @fullName.
+  ///
+  /// In la, this message translates to:
+  /// **'Nomen Plenum (ex. Paroecia)'**
+  String get fullName;
+
+  /// No description provided for @saveSelection.
+  ///
+  /// In la, this message translates to:
+  /// **'Servare Optionem'**
+  String get saveSelection;
+
+  /// No description provided for @manageCategories.
+  ///
+  /// In la, this message translates to:
+  /// **'Curo Categoriae Entitatis'**
+  String get manageCategories;
+
+  /// No description provided for @addCategory.
+  ///
+  /// In la, this message translates to:
+  /// **'Nova Categoria'**
+  String get addCategory;
+
+  /// No description provided for @selectHouses.
+  ///
+  /// In la, this message translates to:
+  /// **'Elige Domus (Conventus)'**
+  String get selectHouses;
+
+  /// No description provided for @houses.
+  ///
+  /// In la, this message translates to:
+  /// **'Domus (Conventus)'**
+  String get houses;
+
+  /// No description provided for @housesSelected.
+  ///
+  /// In la, this message translates to:
+  /// **'Domus electae'**
+  String get housesSelected;
+
+  /// No description provided for @searchHint.
+  ///
+  /// In la, this message translates to:
+  /// **'Quaerere...'**
+  String get searchHint;
+
+  /// No description provided for @searchHouseHint.
+  ///
+  /// In la, this message translates to:
+  /// **'Quaerere nomen domus...'**
+  String get searchHouseHint;
+
+  /// No description provided for @shortAbbreviation.
+  ///
+  /// In la, this message translates to:
+  /// **'Brevis (ex. Pa)'**
+  String get shortAbbreviation;
+
+  /// No description provided for @longDescription.
+  ///
+  /// In la, this message translates to:
+  /// **'Longa (ex. Paroecia)'**
+  String get longDescription;
 }
 
 class _AppLocalizationsDelegate

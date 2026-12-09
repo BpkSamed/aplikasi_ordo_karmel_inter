@@ -682,5 +682,35 @@
   "logoutConfirmTitle": "Logout Confirmation",
   "logoutConfirmMessage": "Are you sure you want to log out?",
   "btnNo": "No",
-  "btnYes": "Yes"
+  "btnYes": "Yes",
+
+  "validationEmptyName": "Name cannot be empty",
+  "validationEmptyDiocese": "Diocese cannot be empty",
+  "exCarmeliteEntityLabel": "Province of Origin (Ex Carmelite Entity)",
+  "statusLabel": "Title / Status",
+  "selectAddressHint": "Select Address",
+  "selectOrdinationDateHint": "Select Ordination Date",
+  "selectTransferDateHint": "Select Transfer Date",
+  "transferDateLabel": "Transfer Date",
+  "saveSuccessMsg": "Bishop data successfully saved.",
+  "errorMsg": "An error occurred",
+
+  "editMasterData": "Edit Master Data",
+  "manageMasterData": "Manage Master Data",
+  "houseFunctions": "House Functions / Abbreviations",
+  "abbreviation": "Abbreviation (e.g., Pa)",
+  "fullName": "Full Name (e.g., Paroecia)",
+  "saveSelection": "Save Selection",
+  "manageCategories": "Manage Entity Categories",
+  "addCategory": "New Category",
+  "categoryEntityNameRequired": "Category and Entity Name are required!",
+  "parentEntityConventusNameRequired": "Parent Entity and Monastery Name are required!",
+
+  "selectHouses": "Select Houses (Conventus)",
+  "houses": "Houses (Conventus)",
+  "housesSelected": "Houses selected",
+  "searchHint": "Search...",
+  "searchHouseHint": "Search house name...",
+  "shortAbbreviation": "Short (e.g., Pa)",
+  "longDescription": "Long (e.g., Paroecia)"
 }

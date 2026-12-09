@@ -77,7 +77,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get directoryManagementMenu => 'Menu Gestione Directory';
 
   @override
-  String get manageMasterData => 'Gestisci Dati Master';
+  String get manageMasterData => 'Gestisci Dati Principali';
 
   @override
   String get masterDataSubtitle => 'Indirizzi, Entità e Monasteri';
@@ -914,7 +914,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get categoryEntityNameRequired =>
-      'Categoria e Nome Entità sono obbligatori!';
+      'La Categoria e il Nome dell\'Entità sono obbligatori!';
 
   @override
   String get ministryTypeRequiredAlert => 'Seleziona il Tipo di Ministero!';
@@ -928,7 +928,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get parentEntityConventusNameRequired =>
-      'Seleziona Entità Madre e inserisci il Nome del Monastero!';
+      'L\'Entità Madre e il Nome del Monastero sono obbligatori!';
 
   @override
   String get conventusUpdateSuccess =>
@@ -938,7 +938,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get conventusSaveSuccess => 'Dati del monastero salvati con successo!';
 
   @override
-  String get editMasterData => 'Modifica Dati Master';
+  String get editMasterData => 'Modifica Dati Principali';
 
   @override
   String get editAddressTitle => 'Modifica Indirizzo';
@@ -1576,4 +1576,74 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get logoutConfirmMessage =>
       'Sei sicuro di voler uscire dal tuo account?';
+
+  @override
+  String get validationEmptyName => 'Il nome non può essere vuoto';
+
+  @override
+  String get validationEmptyDiocese => 'La diocesi non può essere vuota';
+
+  @override
+  String get exCarmeliteEntityLabel =>
+      'Provincia di Origine (Ex Entità Carmelitana)';
+
+  @override
+  String get statusLabel => 'Titolo / Stato';
+
+  @override
+  String get selectAddressHint => 'Seleziona Indirizzo';
+
+  @override
+  String get selectOrdinationDateHint => 'Seleziona Data di Ordinazione';
+
+  @override
+  String get selectTransferDateHint => 'Seleziona Data di Trasferimento';
+
+  @override
+  String get transferDateLabel => 'Data di Trasferimento';
+
+  @override
+  String get saveSuccessMsg => 'Dati del vescovo salvati con successo.';
+
+  @override
+  String get errorMsg => 'Si è verificato un errore';
+
+  @override
+  String get houseFunctions => 'Funzioni della Casa / Abbreviazioni';
+
+  @override
+  String get abbreviation => 'Abbreviazione (es. Pa)';
+
+  @override
+  String get fullName => 'Nome Completo (es. Paroecia)';
+
+  @override
+  String get saveSelection => 'Salva Selezione';
+
+  @override
+  String get manageCategories => 'Gestisci Categorie di Entità';
+
+  @override
+  String get addCategory => 'Nuova Categoria';
+
+  @override
+  String get selectHouses => 'Seleziona Case (Conventus)';
+
+  @override
+  String get houses => 'Case (Conventus)';
+
+  @override
+  String get housesSelected => 'Case selezionate';
+
+  @override
+  String get searchHint => 'Cerca...';
+
+  @override
+  String get searchHouseHint => 'Cerca nome casa...';
+
+  @override
+  String get shortAbbreviation => 'Breve (es. Pa)';
+
+  @override
+  String get longDescription => 'Lunga (es. Paroecia)';
 }
